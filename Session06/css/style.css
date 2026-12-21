@@ -1,0 +1,18 @@
+ h2 {
+     color: blueviolet;
+     font-family: 'Trebuchet MS';
+     
+    }
+.長所と短所{
+    color: pink;
+    font-family: "Bitcount Grid Double", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+p{
+    color: red;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode';
+}
